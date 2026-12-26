@@ -1,0 +1,72 @@
+name: Dobra iOS
+'on': [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  iphone:
+    runs-on: macos-15
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compilar Release para iPhone
+        run: |
+          xcodebuild -version
+          xcodebuild -project Dobra.xcodeproj -scheme Dobra -configuration Release \
+            -destination "generic/platform=iOS" -derivedDataPath DerivedData \
+            CODE_SIGNING_ALLOWED=NO build
+      - name: Empacotar IPA sem assinatura
+        run: |
+          mkdir Payload
+          ditto DerivedData/Build/Products/Release-iphoneos/Dobra.app Payload/Dobra.app
+          test -x Payload/Dobra.app/Dobra
+          lipo -verify_arch arm64 Payload/Dobra.app/Dobra
+          plutil -lint Payload/Dobra.app/Info.plist
+          ditto -c -k --keepParent Payload Dobra-sem-assinatura.ipa
+          unzip -tq Dobra-sem-assinatura.ipa
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Dobra-iPhone
+          path: Dobra-sem-assinatura.ipa
+          if-no-files-found: error
+  simulator:
+    runs-on: macos-15
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descobrir Xcode, scheme e simuladores
+        run: |
+          xcodebuild -version
+          xcodebuild -list -project Dobra.xcodeproj
+          xcrun simctl list devices available
+          python3 - <<'PY'
+          import json, subprocess, os
+          data = json.loads(subprocess.check_output(['xcrun','simctl','list','devices','available','-j']))['devices']
+          devices = [d for k in sorted(data,reverse=True) if '.iOS-' in k and int(k.split('iOS-')[-1].split('-')[0]) >= 18 for d in data[k] if d['name'].startswith('iPhone')]
+          device = next((d for d in devices if d['name']=='iPhone 16'), devices[0])
+          print(device['name'])
+          with open(os.environ['GITHUB_ENV'],'a') as f:
+              print('PHONE='+device['udid'],file=f)
+          PY
+      - name: Compilar para o simulador
+        run: |
+          xcodebuild -project Dobra.xcodeproj -scheme Dobra -configuration Debug \
+            -destination "platform=iOS Simulator,id=$PHONE" -derivedDataPath DerivedData \
+            CODE_SIGNING_ALLOWED=NO build-for-testing
+          ditto -c -k --keepParent DerivedData/Build/Products/Debug-iphonesimulator/Dobra.app Dobra-simulador.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Dobra-simulador
+          path: Dobra-simulador.zip
+          if-no-files-found: error
+      - name: Rodar testes do núcleo e da interface
+        run: |
+          xcrun simctl boot "$PHONE" || xcrun simctl bootstatus "$PHONE" -b
+          xcodebuild -project Dobra.xcodeproj -scheme Dobra -configuration Debug \
+            -destination "platform=iOS Simulator,id=$PHONE" -parallel-testing-enabled NO \
+            -derivedDataPath DerivedData -resultBundlePath Resultado.xcresult CODE_SIGNING_ALLOWED=NO test-without-building
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Resultado-iOS
+          path: Resultado.xcresult
+          if-no-files-found: ignore

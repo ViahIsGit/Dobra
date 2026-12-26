@@ -1,0 +1,633 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		E0C46FC9C6960273B8657C66 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "folder.assetcatalog";
+			path = "Assets.xcassets";
+			sourceTree = "<group>";
+		};
+		9AE1622C9985206C96592322 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Chat.swift";
+			sourceTree = "<group>";
+		};
+		9284D755F67378B3B1F4FAED = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Media.swift";
+			sourceTree = "<group>";
+		};
+		DCB0E41C0D5013A246FD37BA = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "MessageRow.swift";
+			sourceTree = "<group>";
+		};
+		234CFA068CB0130B8A57E7D0 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Timeline.swift";
+			sourceTree = "<group>";
+		};
+		2C2265A5101B7B6EAAE9FDEE = {
+			isa = PBXGroup;
+			children = (9AE1622C9985206C96592322, 9284D755F67378B3B1F4FAED, DCB0E41C0D5013A246FD37BA, 234CFA068CB0130B8A57E7D0, );
+			path = Chat;
+			sourceTree = "<group>";
+		};
+		CF09EAE1E4248A0C20362B81 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Previews.swift";
+			sourceTree = "<group>";
+		};
+		ECB31A0C1D035A7FA9AAE5E5 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Theme.swift";
+			sourceTree = "<group>";
+		};
+		BB2869C24C9969AC9A594F5D = {
+			isa = PBXGroup;
+			children = (CF09EAE1E4248A0C20362B81, ECB31A0C1D035A7FA9AAE5E5, );
+			path = Design;
+			sourceTree = "<group>";
+		};
+		CE10ED15D4417AA62AF09E49 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Authorization.swift";
+			sourceTree = "<group>";
+		};
+		4A2E1F23E0AC52E44BB7BA6B = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "ConnectedHome.swift";
+			sourceTree = "<group>";
+		};
+		99341D2B57468871D4B71941 = {
+			isa = PBXGroup;
+			children = (CE10ED15D4417AA62AF09E49, 4A2E1F23E0AC52E44BB7BA6B, );
+			path = Discord;
+			sourceTree = "<group>";
+		};
+		049EF6B8165284A388DDF1FC = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "DobraApp.swift";
+			sourceTree = "<group>";
+		};
+		84890044683C116F8F8D21CB = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Home.swift";
+			sourceTree = "<group>";
+		};
+		05EBE3336B6C65DB18160826 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Profile.swift";
+			sourceTree = "<group>";
+		};
+		ADD9889486D8B8509B6BC0CC = {
+			isa = PBXGroup;
+			children = (84890044683C116F8F8D21CB, 05EBE3336B6C65DB18160826, );
+			path = Home;
+			sourceTree = "<group>";
+		};
+		FC4A695F02A8A53A129DCB9A = {
+			isa = PBXGroup;
+			children = (E0C46FC9C6960273B8657C66, 2C2265A5101B7B6EAAE9FDEE, BB2869C24C9969AC9A594F5D, 99341D2B57468871D4B71941, 049EF6B8165284A388DDF1FC, ADD9889486D8B8509B6BC0CC, );
+			path = App;
+			sourceTree = "<group>";
+		};
+		48DEEE1746A3EBE3CFA23AAE = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Conversation.swift";
+			sourceTree = "<group>";
+		};
+		D63EE57B35031733564F79E2 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Demo.swift";
+			sourceTree = "<group>";
+		};
+		57A63500AD786D9CFED86D36 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "DiscordAPI.swift";
+			sourceTree = "<group>";
+		};
+		48F95CEA02D922ADF50E524C = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "DiscordData.swift";
+			sourceTree = "<group>";
+		};
+		96CD4A40E7DEACD9E46A3492 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Palette.swift";
+			sourceTree = "<group>";
+		};
+		4223640957B6BCCBA7AD0551 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Studio.swift";
+			sourceTree = "<group>";
+		};
+		68836C550EE20FAE0E06B299 = {
+			isa = PBXGroup;
+			children = (48DEEE1746A3EBE3CFA23AAE, D63EE57B35031733564F79E2, 57A63500AD786D9CFED86D36, 48F95CEA02D922ADF50E524C, 96CD4A40E7DEACD9E46A3492, 4223640957B6BCCBA7AD0551, );
+			path = Core;
+			sourceTree = "<group>";
+		};
+		D3287AC3E6E807782E914D8F = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "DiscordTests.swift";
+			sourceTree = "<group>";
+		};
+		907D389C3B18E58AF9423A28 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "StudioTests.swift";
+			sourceTree = "<group>";
+		};
+		39FDEC1194D94212B871A28B = {
+			isa = PBXGroup;
+			children = (D3287AC3E6E807782E914D8F, 907D389C3B18E58AF9423A28, );
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		302A591D876248A576F60F40 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Journey.swift";
+			sourceTree = "<group>";
+		};
+		8D5093D2C263EEDEAE2010BE = {
+			isa = PBXGroup;
+			children = (302A591D876248A576F60F40, );
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		F3E2F7ED64B09D4718B1083C = {
+			isa = PBXFileReference;
+			lastKnownFileType = "text.xcconfig";
+			path = "Dobra.xcconfig";
+			sourceTree = "<group>";
+		};
+		4462791F4382CCE54192D425 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "text.plist.xml";
+			path = "Info.plist";
+			sourceTree = "<group>";
+		};
+		08EEF539A249832D6A2657BF = {
+			isa = PBXFileReference;
+			lastKnownFileType = "text.xcconfig";
+			path = "Local.example.xcconfig";
+			sourceTree = "<group>";
+		};
+		8851142DA56FD885CE668A16 = {
+			isa = PBXGroup;
+			children = (F3E2F7ED64B09D4718B1083C, 4462791F4382CCE54192D425, 08EEF539A249832D6A2657BF, );
+			path = Config;
+			sourceTree = "<group>";
+		};
+		4345D9355DEAEEB6C7F276F5 = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.application";
+			includeInIndex = 0;
+			path = "Dobra.app";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		5B3B4B449630802FC5B3493F = {
+			isa = PBXBuildFile;
+			fileRef = 9AE1622C9985206C96592322;
+		};
+		58B050C23E9182D475DF02F4 = {
+			isa = PBXBuildFile;
+			fileRef = 9284D755F67378B3B1F4FAED;
+		};
+		73DEF78E98FE7E429452D6B9 = {
+			isa = PBXBuildFile;
+			fileRef = DCB0E41C0D5013A246FD37BA;
+		};
+		345F5DBD38EEFA4DA07C1825 = {
+			isa = PBXBuildFile;
+			fileRef = 234CFA068CB0130B8A57E7D0;
+		};
+		25EEAD27F4C49558EE69FC92 = {
+			isa = PBXBuildFile;
+			fileRef = CF09EAE1E4248A0C20362B81;
+		};
+		175AD5EB2397A8D10242D0C8 = {
+			isa = PBXBuildFile;
+			fileRef = ECB31A0C1D035A7FA9AAE5E5;
+		};
+		3171F2B594E5151E89BCB74B = {
+			isa = PBXBuildFile;
+			fileRef = CE10ED15D4417AA62AF09E49;
+		};
+		95C53740E06983F361ADB329 = {
+			isa = PBXBuildFile;
+			fileRef = 4A2E1F23E0AC52E44BB7BA6B;
+		};
+		1D0A48AFA3F0BD23B3A16C5D = {
+			isa = PBXBuildFile;
+			fileRef = 049EF6B8165284A388DDF1FC;
+		};
+		7E9B97C0470ECEB343700AED = {
+			isa = PBXBuildFile;
+			fileRef = 84890044683C116F8F8D21CB;
+		};
+		409BE31442C155D9B7FB340F = {
+			isa = PBXBuildFile;
+			fileRef = 05EBE3336B6C65DB18160826;
+		};
+		5662FB0355102A685A7C64C1 = {
+			isa = PBXBuildFile;
+			fileRef = 48DEEE1746A3EBE3CFA23AAE;
+		};
+		A9C5DE5EBC2B6CA1FEA5410D = {
+			isa = PBXBuildFile;
+			fileRef = D63EE57B35031733564F79E2;
+		};
+		E9BA38EA4F5854C2E1070D79 = {
+			isa = PBXBuildFile;
+			fileRef = 57A63500AD786D9CFED86D36;
+		};
+		255BC9CF67D88D10BFBEBA28 = {
+			isa = PBXBuildFile;
+			fileRef = 48F95CEA02D922ADF50E524C;
+		};
+		A112EFEE4EFEAFA3B8A39F84 = {
+			isa = PBXBuildFile;
+			fileRef = 96CD4A40E7DEACD9E46A3492;
+		};
+		D1FB80664AD44025A77FA905 = {
+			isa = PBXBuildFile;
+			fileRef = 4223640957B6BCCBA7AD0551;
+		};
+		ABB3C91895D66353FE56D47E = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (5B3B4B449630802FC5B3493F, 58B050C23E9182D475DF02F4, 73DEF78E98FE7E429452D6B9, 345F5DBD38EEFA4DA07C1825, 25EEAD27F4C49558EE69FC92, 175AD5EB2397A8D10242D0C8, 3171F2B594E5151E89BCB74B, 95C53740E06983F361ADB329, 1D0A48AFA3F0BD23B3A16C5D, 7E9B97C0470ECEB343700AED, 409BE31442C155D9B7FB340F, 5662FB0355102A685A7C64C1, A9C5DE5EBC2B6CA1FEA5410D, E9BA38EA4F5854C2E1070D79, 255BC9CF67D88D10BFBEBA28, A112EFEE4EFEAFA3B8A39F84, D1FB80664AD44025A77FA905, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B62693DA06D7A69E17B2045A = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		168227E37D04E2910FDCA52B = {
+			isa = PBXBuildFile;
+			fileRef = E0C46FC9C6960273B8657C66;
+		};
+		661002BBBDDC1B48F38B0BBF = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (168227E37D04E2910FDCA52B, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E14144897EAEFE8C1A30AA3F = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.independente.Dobra";
+				CODE_SIGN_STYLE = Automatic;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = 1;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks", );
+				INFOPLIST_FILE = "Config/Info.plist";
+				GENERATE_INFOPLIST_FILE = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ENABLE_PREVIEWS = YES;
+			};
+			baseConfigurationReference = F3E2F7ED64B09D4718B1083C;
+		};
+		F0B9D46A5E54F9D2D55F1F46 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.independente.Dobra";
+				CODE_SIGN_STYLE = Automatic;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = 1;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks", );
+				INFOPLIST_FILE = "Config/Info.plist";
+				GENERATE_INFOPLIST_FILE = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ENABLE_PREVIEWS = YES;
+			};
+			baseConfigurationReference = F3E2F7ED64B09D4718B1083C;
+		};
+		E92C96E256ED01E86EC9EA70 = {
+			isa = XCConfigurationList;
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+			buildConfigurations = (E14144897EAEFE8C1A30AA3F, F0B9D46A5E54F9D2D55F1F46, );
+		};
+		6A929B81870783331E664A9B = {
+			isa = PBXNativeTarget;
+			name = Dobra;
+			productName = Dobra;
+			productReference = 4345D9355DEAEEB6C7F276F5;
+			productType = "com.apple.product-type.application";
+			buildConfigurationList = E92C96E256ED01E86EC9EA70;
+			buildPhases = (ABB3C91895D66353FE56D47E, B62693DA06D7A69E17B2045A, 661002BBBDDC1B48F38B0BBF, );
+			buildRules = ();
+			dependencies = ();
+		};
+		1DE90C2BC146022E3F6BDC74 = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.cfbundle";
+			includeInIndex = 0;
+			path = "DobraTests.xctest";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		0AEEC2775CD1060FB731D658 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0;
+			proxyType = 1;
+			remoteGlobalIDString = 6A929B81870783331E664A9B;
+			remoteInfo = Dobra;
+		};
+		A10A8156564B5BD55D7EFABE = {
+			isa = PBXTargetDependency;
+			target = 6A929B81870783331E664A9B;
+			targetProxy = 0AEEC2775CD1060FB731D658;
+		};
+		262A660B62ABAC190EFC3066 = {
+			isa = PBXBuildFile;
+			fileRef = D3287AC3E6E807782E914D8F;
+		};
+		CF3F03986047169750A067F2 = {
+			isa = PBXBuildFile;
+			fileRef = 907D389C3B18E58AF9423A28;
+		};
+		3E4C4516FF99C0819B0ED152 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (262A660B62ABAC190EFC3066, CF3F03986047169750A067F2, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F51D58CD8C44EB2A7A35918C = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D5B080500641043B090EF7B6 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA034B15EDE6F1406C3E9422 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.independente.DobraTests";
+				CODE_SIGN_STYLE = Automatic;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = 1;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks", );
+				GENERATE_INFOPLIST_FILE = YES;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Dobra.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Dobra";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+			};
+		};
+		B62C17BD68416B313D1DDCEA = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.independente.DobraTests";
+				CODE_SIGN_STYLE = Automatic;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = 1;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks", );
+				GENERATE_INFOPLIST_FILE = YES;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Dobra.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Dobra";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+			};
+		};
+		741DEA5E12CE3C47D4CD16C8 = {
+			isa = XCConfigurationList;
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+			buildConfigurations = (FA034B15EDE6F1406C3E9422, B62C17BD68416B313D1DDCEA, );
+		};
+		424C6A8A59C36D2D09709BA7 = {
+			isa = PBXNativeTarget;
+			name = DobraTests;
+			productName = DobraTests;
+			productReference = 1DE90C2BC146022E3F6BDC74;
+			productType = "com.apple.product-type.bundle.unit-test";
+			buildConfigurationList = 741DEA5E12CE3C47D4CD16C8;
+			buildPhases = (3E4C4516FF99C0819B0ED152, F51D58CD8C44EB2A7A35918C, D5B080500641043B090EF7B6, );
+			buildRules = ();
+			dependencies = (A10A8156564B5BD55D7EFABE, );
+		};
+		6430B842A38DC8E882317A21 = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.cfbundle";
+			includeInIndex = 0;
+			path = "DobraUITests.xctest";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		4AEA189752AFE54F23D47C79 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0;
+			proxyType = 1;
+			remoteGlobalIDString = 6A929B81870783331E664A9B;
+			remoteInfo = Dobra;
+		};
+		8A230CE5D0878BDC9161A509 = {
+			isa = PBXTargetDependency;
+			target = 6A929B81870783331E664A9B;
+			targetProxy = 4AEA189752AFE54F23D47C79;
+		};
+		3BB1750FDFA46C41249F15D4 = {
+			isa = PBXBuildFile;
+			fileRef = 302A591D876248A576F60F40;
+		};
+		4D7F3793DCAF54ED3EDBDAF2 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (3BB1750FDFA46C41249F15D4, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		97EBA59DED04B0AC65AE866E = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		632CB5C17DCBBD68C8F4FEE8 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E778117A9B501FAB65EAA0C = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.independente.DobraUITests";
+				CODE_SIGN_STYLE = Automatic;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = 1;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks", );
+				GENERATE_INFOPLIST_FILE = YES;
+				TEST_TARGET_NAME = Dobra;
+			};
+		};
+		609D452CAD7B5238C3682D93 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.independente.DobraUITests";
+				CODE_SIGN_STYLE = Automatic;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = 1;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks", );
+				GENERATE_INFOPLIST_FILE = YES;
+				TEST_TARGET_NAME = Dobra;
+			};
+		};
+		90BF531DC282B12685AB96C4 = {
+			isa = XCConfigurationList;
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+			buildConfigurations = (2E778117A9B501FAB65EAA0C, 609D452CAD7B5238C3682D93, );
+		};
+		03D1AFE470B5CC0EC7DBF858 = {
+			isa = PBXNativeTarget;
+			name = DobraUITests;
+			productName = DobraUITests;
+			productReference = 6430B842A38DC8E882317A21;
+			productType = "com.apple.product-type.bundle.ui-testing";
+			buildConfigurationList = 90BF531DC282B12685AB96C4;
+			buildPhases = (4D7F3793DCAF54ED3EDBDAF2, 97EBA59DED04B0AC65AE866E, 632CB5C17DCBBD68C8F4FEE8, );
+			buildRules = ();
+			dependencies = (8A230CE5D0878BDC9161A509, );
+		};
+		FBDC4F23F93125BBEEAE800C = {
+			isa = PBXGroup;
+			name = Products;
+			children = (4345D9355DEAEEB6C7F276F5, 1DE90C2BC146022E3F6BDC74, 6430B842A38DC8E882317A21, );
+			sourceTree = "<group>";
+		};
+		DC76E9F0C0006E8F919E0C51 = {
+			isa = PBXGroup;
+			children = (FC4A695F02A8A53A129DCB9A, 68836C550EE20FAE0E06B299, 39FDEC1194D94212B871A28B, 8D5093D2C263EEDEAE2010BE, 8851142DA56FD885CE668A16, FBDC4F23F93125BBEEAE800C, );
+			sourceTree = "<group>";
+		};
+		89E1FD6268CC0F221A2BE178 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = "18.0";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = "6.0";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				ENABLE_TESTABILITY = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+		};
+		E6DE6C99132752C914FEF632 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = "18.0";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = "6.0";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited)";
+				ENABLE_TESTABILITY = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ONLY_ACTIVE_ARCH = NO;
+			};
+		};
+		A411248851BA55258DE27FCE = {
+			isa = XCConfigurationList;
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+			buildConfigurations = (89E1FD6268CC0F221A2BE178, E6DE6C99132752C914FEF632, );
+		};
+		98F54143AB4E86B28C3AFEE0 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					6A929B81870783331E664A9B = {
+						CreatedOnToolsVersion = "16.2";
+					};
+					424C6A8A59C36D2D09709BA7 = {
+						CreatedOnToolsVersion = "16.2";
+						TestTargetID = 6A929B81870783331E664A9B;
+					};
+					03D1AFE470B5CC0EC7DBF858 = {
+						CreatedOnToolsVersion = "16.2";
+						TestTargetID = 6A929B81870783331E664A9B;
+					};
+				};
+			};
+			buildConfigurationList = A411248851BA55258DE27FCE;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "pt-BR";
+			hasScannedForEncodings = 0;
+			knownRegions = ("pt-BR", Base, );
+			mainGroup = DC76E9F0C0006E8F919E0C51;
+			productRefGroup = FBDC4F23F93125BBEEAE800C;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (6A929B81870783331E664A9B, 424C6A8A59C36D2D09709BA7, 03D1AFE470B5CC0EC7DBF858, );
+		};
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0;
+}

@@ -1,0 +1,3 @@
+// O identificador público é opcional para a demonstração.
+DISCORD_CLIENT_ID =
+#include? "Local.xcconfig"

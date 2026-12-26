@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Scheme LastUpgradeVersion="1620" version="1.7">
+ <BuildAction parallelizeBuildables="YES" buildImplicitDependencies="YES">
+  <BuildActionEntries>
+   <BuildActionEntry buildForTesting="YES" buildForRunning="YES" buildForProfiling="YES" buildForArchiving="YES" buildForAnalyzing="YES"><BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="6A929B81870783331E664A9B" BuildableName="Dobra.app" BlueprintName="Dobra" ReferencedContainer="container:Dobra.xcodeproj"/></BuildActionEntry>
+   <BuildActionEntry buildForTesting="YES" buildForRunning="NO" buildForProfiling="NO" buildForArchiving="NO" buildForAnalyzing="NO"><BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="424C6A8A59C36D2D09709BA7" BuildableName="DobraTests.xctest" BlueprintName="DobraTests" ReferencedContainer="container:Dobra.xcodeproj"/></BuildActionEntry>
+   <BuildActionEntry buildForTesting="YES" buildForRunning="NO" buildForProfiling="NO" buildForArchiving="NO" buildForAnalyzing="NO"><BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="03D1AFE470B5CC0EC7DBF858" BuildableName="DobraUITests.xctest" BlueprintName="DobraUITests" ReferencedContainer="container:Dobra.xcodeproj"/></BuildActionEntry>
+  </BuildActionEntries>
+ </BuildAction>
+ <TestAction buildConfiguration="Debug" selectedDebuggerIdentifier="Xcode.DebuggerFoundation.Debugger.LLDB" selectedLauncherIdentifier="Xcode.DebuggerFoundation.Launcher.LLDB" shouldUseLaunchSchemeArgsEnv="YES">
+  <Testables><TestableReference skipped="NO"><BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="424C6A8A59C36D2D09709BA7" BuildableName="DobraTests.xctest" BlueprintName="DobraTests" ReferencedContainer="container:Dobra.xcodeproj"/></TestableReference><TestableReference skipped="NO" parallelizable="NO"><BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="03D1AFE470B5CC0EC7DBF858" BuildableName="DobraUITests.xctest" BlueprintName="DobraUITests" ReferencedContainer="container:Dobra.xcodeproj"/></TestableReference></Testables>
+  <MacroExpansion><BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="6A929B81870783331E664A9B" BuildableName="Dobra.app" BlueprintName="Dobra" ReferencedContainer="container:Dobra.xcodeproj"/></MacroExpansion>
+ </TestAction>
+ <LaunchAction buildConfiguration="Debug" selectedDebuggerIdentifier="Xcode.DebuggerFoundation.Debugger.LLDB" selectedLauncherIdentifier="Xcode.DebuggerFoundation.Launcher.LLDB" launchStyle="0" useCustomWorkingDirectory="NO" ignoresPersistentStateOnLaunch="NO" debugDocumentVersioning="YES" allowLocationSimulation="NO">
+  <BuildableProductRunnable runnableDebuggingMode="0"><BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="6A929B81870783331E664A9B" BuildableName="Dobra.app" BlueprintName="Dobra" ReferencedContainer="container:Dobra.xcodeproj"/></BuildableProductRunnable>
+ </LaunchAction>
+ <ProfileAction buildConfiguration="Release" shouldUseLaunchSchemeArgsEnv="YES"><BuildableProductRunnable runnableDebuggingMode="0"><BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="6A929B81870783331E664A9B" BuildableName="Dobra.app" BlueprintName="Dobra" ReferencedContainer="container:Dobra.xcodeproj"/></BuildableProductRunnable></ProfileAction>
+ <AnalyzeAction buildConfiguration="Debug"/>
+ <ArchiveAction buildConfiguration="Release" revealArchiveInOrganizer="YES"/>
+</Scheme>
