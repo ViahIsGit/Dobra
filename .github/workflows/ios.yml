@@ -4,10 +4,10 @@ permissions:
   contents: read
 jobs:
   iphone:
-    runs-on: macos-15
+    runs-on: macos-26
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - name: Compilar Release para iPhone
         run: |
           xcodebuild -version
@@ -23,16 +23,17 @@ jobs:
           plutil -lint Payload/Dobra.app/Info.plist
           ditto -c -k --keepParent Payload Dobra-sem-assinatura.ipa
           unzip -tq Dobra-sem-assinatura.ipa
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: Dobra-iPhone
           path: Dobra-sem-assinatura.ipa
+          archive: false
           if-no-files-found: error
   simulator:
-    runs-on: macos-15
+    runs-on: macos-26
     timeout-minutes: 35
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - name: Descobrir Xcode, scheme e simuladores
         run: |
           xcodebuild -version
@@ -53,10 +54,11 @@ jobs:
             -destination "platform=iOS Simulator,id=$PHONE" -derivedDataPath DerivedData \
             CODE_SIGNING_ALLOWED=NO build-for-testing
           ditto -c -k --keepParent DerivedData/Build/Products/Debug-iphonesimulator/Dobra.app Dobra-simulador.zip
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: Dobra-simulador
           path: Dobra-simulador.zip
+          archive: false
           if-no-files-found: error
       - name: Rodar testes do núcleo e da interface
         run: |
@@ -64,7 +66,7 @@ jobs:
           xcodebuild -project Dobra.xcodeproj -scheme Dobra -configuration Debug \
             -destination "platform=iOS Simulator,id=$PHONE" -parallel-testing-enabled NO \
             -derivedDataPath DerivedData -resultBundlePath Resultado.xcresult CODE_SIGNING_ALLOWED=NO test-without-building
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         if: always()
         with:
           name: Resultado-iOS
