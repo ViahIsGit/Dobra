@@ -4,7 +4,7 @@ permissions:
   contents: read
 jobs:
   iphone:
-    runs-on: macos-26
+    runs-on: macos-26-intel
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -30,7 +30,7 @@ jobs:
           archive: false
           if-no-files-found: error
   simulator:
-    runs-on: macos-26
+    runs-on: macos-15-intel
     timeout-minutes: 35
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -52,7 +52,7 @@ jobs:
         run: |
           xcodebuild -project Dobra.xcodeproj -scheme Dobra -configuration Debug \
             -destination "platform=iOS Simulator,id=$PHONE" -derivedDataPath DerivedData \
-            CODE_SIGNING_ALLOWED=NO build-for-testing
+            CODE_SIGNING_ALLOWED=NO ONLY_ACTIVE_ARCH=NO build-for-testing
           ditto -c -k --keepParent DerivedData/Build/Products/Debug-iphonesimulator/Dobra.app Dobra-simulador.zip
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:

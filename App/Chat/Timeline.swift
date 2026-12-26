@@ -115,7 +115,7 @@ struct Timeline: UIViewRepresentable {
             guard model.rows.indices.contains(index) else { return nil }
             return ReadingPoint(
                 id: model.rows[index].id, index: index,
-                offset: max(0, top - table.rectForRow(at: path).minY),
+                offset: Double(max(0, top - table.rectForRow(at: path).minY)),
                 next: index + 1 < model.rows.count ? model.rows[index + 1].id : nil,
                 previous: index > 0 ? model.rows[index - 1].id : nil)
         }
@@ -140,7 +140,13 @@ struct Timeline: UIViewRepresentable {
                 table.layoutIfNeeded()
                 let frame = table.rectForRow(at: path)
                 let maxY = max(0, table.contentSize.height - table.bounds.height)
-                let y = target.map { frame.minY + min($0.offset, max(0, frame.height - 1)) } ?? maxY
+                let y: CGFloat
+                if let target {
+                    let offset = min(CGFloat(target.offset), max(0, frame.height - 1))
+                    y = frame.minY + offset
+                } else {
+                    y = maxY
+                }
                 table.setContentOffset(CGPoint(x: 0, y: min(max(0, y), maxY)), animated: false)
                 table.layoutIfNeeded()
             }
