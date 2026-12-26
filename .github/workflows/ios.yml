@@ -19,7 +19,7 @@ jobs:
           mkdir Payload
           ditto DerivedData/Build/Products/Release-iphoneos/Dobra.app Payload/Dobra.app
           test -x Payload/Dobra.app/Dobra
-          lipo -verify_arch arm64 Payload/Dobra.app/Dobra
+          lipo Payload/Dobra.app/Dobra -verify_arch arm64
           plutil -lint Payload/Dobra.app/Info.plist
           ditto -c -k --keepParent Payload Dobra-sem-assinatura.ipa
           unzip -tq Dobra-sem-assinatura.ipa
